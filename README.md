@@ -13,7 +13,6 @@
 </p>
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/sRd2yqhT0vkAAAAC/goku-thumbs-up.gif" width="350"/>
 </p>
 
 <p align="center"><code>═══════════════════════════════════════════════════════════</code></p>
